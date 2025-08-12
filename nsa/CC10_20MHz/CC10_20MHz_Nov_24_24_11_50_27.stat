@@ -1,12 +1,12 @@
    1,               ,    ,            ,            ,Max Configured Simulation Time (seconds) = 10.000000000
    1,               ,    ,            ,            ,Simulation End Time (seconds) = 4.001001001
    1,               , [0],    Physical,         LTE,Signals transmitted = 4001
-   1,               , [0],    Physical,         LTE,Signals locked on by PHY = 0
-   1,               , [0],    Physical,         LTE,Transport blocks received and forwarded to MAC = 0
+   1,               , [0],    Physical,         LTE,Signals locked on by PHY = 80
+   1,               , [0],    Physical,         LTE,Transport blocks received and forwarded to MAC = 90
    1,               , [0],    Physical,         LTE,Transport blocks received but with errors = 0
    1,               , [0],    Physical,         LTE,Interference signals received = 0
    1,               , [0],    Physical,         LTE,Total bits sent to MAC = 0
-   1,               , [0],      Layer2,     LTE MAC,Number of receiving Random Access Preamble = 1
+   1,               , [0],      Layer2,     LTE MAC,Number of receiving Random Access Preamble = 100
    1,               , [0],      Layer2,     LTE MAC,Number of sending Random Access Grant = 1
    1,               , [0],      Layer2,     LTE MAC,Number of MAC SDU from Upper Layer = 0
    1,               , [0],      Layer2,     LTE MAC,Number of MAC PDU to Lower Layer = 0
