@@ -1,0 +1,138 @@
+EXata Version 8.2.1.1
+Kernel Version: 17.03
+Build Number: 2024101102
+Build Date: Oct 11 2024, 21:25:18
+EXATA_HOME = D:\Downloads\8.2.1.1\2024101102\exata\8.2.1.1
+
+
+Attempting license checkout ... success.
+Loading scenario handover.config
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\layer2_nr.cpp:1523
+NAS-NR: NAS-NR-UE-ATTACH-TIMEOUT should be set. Change NAS-NR-UE-ATTACH-TIMEOUT Time to 15 seconds.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\duplex.cpp:153
+5G NR: MAC-NR-DUPLEX-MODE should be set. Defaultduplex mode FDD will be used.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\duplex.cpp:500
+5G NR: MAC-NR-NUMEROLOGY should be set. MAC-NR-NUMEROLOGY will be set to default value for Frequency Range.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\layer2_nr.cpp:1290
+NAS-NR: NAS-NR-UE-ATTACH-TIMEOUT should be set. Change NAS-NR-UE-ATTACH-TIMEOUT Time to 15 seconds.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\layer2_nr.cpp:1329
+RRC-NR-DATA-INACTIVITY-TIME should be set. change RRC-NR-DATA-INACTIVITY-TIME time to 10 seconds.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\duplex.cpp:153
+5G NR: MAC-NR-DUPLEX-MODE should be set. Defaultduplex mode FDD will be used.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\duplex.cpp:500
+5G NR: MAC-NR-NUMEROLOGY should be set. MAC-NR-NUMEROLOGY will be set to default value for Frequency Range.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\layer2_nr.cpp:1290
+NAS-NR: NAS-NR-UE-ATTACH-TIMEOUT should be set. Change NAS-NR-UE-ATTACH-TIMEOUT Time to 15 seconds.
+Warning in file C:\jenkins\workspace\Exata_Release\exata\libraries\5g\src\ran\layer2_nr.cpp:1329
+RRC-NR-DATA-INACTIVITY-TIME should be set. change RRC-NR-DATA-INACTIVITY-TIME time to 10 seconds.
+Partition 0, Node 1 (740.44, 824.88, 0.00).
+Partition 0, Node 2 (398.62, 651.25, 0.00).
+Partition 0, Node 3 (988.98, 971.45, 0.00).
+Partition 0, Node 4 (558.82, 1067.04, 0.00).
+Partition 0, Node 5 (402.14, 785.07, 0.00).
+Partition 0, Node 8 (1096.59, 766.74, 0.00).
+Partition 0, Node 6 (702.20, 1188.13, 0.00).
+Partition 0, Node 7 (899.76, 1325.14, 0.00).
+Initialization completed in 1.433 sec at 2024-12-30 07:07:08.028
+Current Sim Time[s] =    0.100000000  Real Time[s] =    0  Completed  1%
+Current Sim Time[s] =    0.200000000  Real Time[s] =    0  Completed  2%
+Current Sim Time[s] =    0.300000000  Real Time[s] =    0  Completed  3%
+Current Sim Time[s] =    0.400000000  Real Time[s] =    0  Completed  4%
+Current Sim Time[s] =    0.500000000  Real Time[s] =    0  Completed  5%
+Current Sim Time[s] =    0.600000000  Real Time[s] =    0  Completed  6%
+Current Sim Time[s] =    0.700000000  Real Time[s] =    0  Completed  7%
+Current Sim Time[s] =    0.800000000  Real Time[s] =    0  Completed  8%
+Current Sim Time[s] =    0.900000000  Real Time[s] =    0  Completed  9%
+Current Sim Time[s] =    1.000000000  Real Time[s] =    0  Completed 10%
+Current Sim Time[s] =    1.100000000  Real Time[s] =    0  Completed 11%
+Current Sim Time[s] =    1.200000000  Real Time[s] =    0  Completed 12%
+Current Sim Time[s] =    1.300000000  Real Time[s] =    0  Completed 13%
+Current Sim Time[s] =    1.400000000  Real Time[s] =    0  Completed 14%
+Current Sim Time[s] =    1.500000000  Real Time[s] =    0  Completed 15%
+Current Sim Time[s] =    1.600000000  Real Time[s] =    0  Completed 16%
+Current Sim Time[s] =    1.700000000  Real Time[s] =    0  Completed 17%
+Current Sim Time[s] =    1.800000000  Real Time[s] =    0  Completed 18%
+Current Sim Time[s] =    1.900000000  Real Time[s] =    0  Completed 19%
+Current Sim Time[s] =    2.000000000  Real Time[s] =    0  Completed 20%
+Current Sim Time[s] =    2.100000000  Real Time[s] =    0  Completed 21%
+Current Sim Time[s] =    2.200000000  Real Time[s] =    0  Completed 22%
+Current Sim Time[s] =    2.300000000  Real Time[s] =    0  Completed 23%
+Current Sim Time[s] =    2.400000000  Real Time[s] =    0  Completed 24%
+Current Sim Time[s] =    2.500000000  Real Time[s] =    0  Completed 25%
+Current Sim Time[s] =    2.600000000  Real Time[s] =    0  Completed 26%
+Current Sim Time[s] =    2.700000000  Real Time[s] =    0  Completed 27%
+Current Sim Time[s] =    2.800000000  Real Time[s] =    0  Completed 28%
+Current Sim Time[s] =    2.900000000  Real Time[s] =    0  Completed 29%
+Current Sim Time[s] =    3.000000000  Real Time[s] =    0  Completed 30%
+Current Sim Time[s] =    3.100000000  Real Time[s] =    1  Completed 31%
+Current Sim Time[s] =    3.200000000  Real Time[s] =    1  Completed 32%
+Current Sim Time[s] =    3.300000000  Real Time[s] =    1  Completed 33%
+Current Sim Time[s] =    3.400000000  Real Time[s] =    1  Completed 34%
+Current Sim Time[s] =    3.500000000  Real Time[s] =    1  Completed 35%
+Current Sim Time[s] =    3.600000000  Real Time[s] =    1  Completed 36%
+Current Sim Time[s] =    3.700000000  Real Time[s] =    1  Completed 37%
+Current Sim Time[s] =    3.800000000  Real Time[s] =    1  Completed 38%
+Current Sim Time[s] =    3.900000000  Real Time[s] =    1  Completed 39%
+Current Sim Time[s] =    4.000000000  Real Time[s] =    1  Completed 40%
+Current Sim Time[s] =    4.100000000  Real Time[s] =    1  Completed 41%
+Current Sim Time[s] =    4.200000000  Real Time[s] =    1  Completed 42%
+Current Sim Time[s] =    4.300000000  Real Time[s] =    1  Completed 43%
+Current Sim Time[s] =    4.400000000  Real Time[s] =    1  Completed 44%
+Current Sim Time[s] =    4.500000000  Real Time[s] =    1  Completed 45%
+Current Sim Time[s] =    4.600000000  Real Time[s] =    1  Completed 46%
+Current Sim Time[s] =    4.700000000  Real Time[s] =    1  Completed 47%
+Current Sim Time[s] =    4.800000000  Real Time[s] =    1  Completed 48%
+Current Sim Time[s] =    4.900000000  Real Time[s] =    1  Completed 49%
+Current Sim Time[s] =    5.000000000  Real Time[s] =    1  Completed 50%
+Current Sim Time[s] =    5.100000000  Real Time[s] =    1  Completed 51%
+Current Sim Time[s] =    5.200000000  Real Time[s] =    1  Completed 52%
+Current Sim Time[s] =    5.300000000  Real Time[s] =    1  Completed 53%
+Current Sim Time[s] =    5.400000000  Real Time[s] =    1  Completed 54%
+Current Sim Time[s] =    5.500000000  Real Time[s] =    1  Completed 55%
+Current Sim Time[s] =    5.600000000  Real Time[s] =    1  Completed 56%
+Current Sim Time[s] =    5.700000000  Real Time[s] =    1  Completed 57%
+Current Sim Time[s] =    5.800000000  Real Time[s] =    2  Completed 58%
+Current Sim Time[s] =    5.900000000  Real Time[s] =    2  Completed 59%
+Current Sim Time[s] =    6.000000000  Real Time[s] =    2  Completed 60%
+Current Sim Time[s] =    6.100000000  Real Time[s] =    2  Completed 61%
+Current Sim Time[s] =    6.200000000  Real Time[s] =    2  Completed 62%
+Current Sim Time[s] =    6.300000000  Real Time[s] =    2  Completed 63%
+Current Sim Time[s] =    6.400000000  Real Time[s] =    2  Completed 64%
+Current Sim Time[s] =    6.500000000  Real Time[s] =    2  Completed 65%
+Current Sim Time[s] =    6.600000000  Real Time[s] =    2  Completed 66%
+Current Sim Time[s] =    6.700000000  Real Time[s] =    2  Completed 67%
+Current Sim Time[s] =    6.800000000  Real Time[s] =    2  Completed 68%
+Current Sim Time[s] =    6.900000000  Real Time[s] =    2  Completed 69%
+Current Sim Time[s] =    7.000000000  Real Time[s] =    2  Completed 70%
+Current Sim Time[s] =    7.100000000  Real Time[s] =    2  Completed 71%
+Current Sim Time[s] =    7.200000000  Real Time[s] =    2  Completed 72%
+Current Sim Time[s] =    7.300000000  Real Time[s] =    2  Completed 73%
+Current Sim Time[s] =    7.400000000  Real Time[s] =    2  Completed 74%
+Current Sim Time[s] =    7.500000000  Real Time[s] =    2  Completed 75%
+Current Sim Time[s] =    7.600000000  Real Time[s] =    2  Completed 76%
+Current Sim Time[s] =    7.700000000  Real Time[s] =    2  Completed 77%
+Current Sim Time[s] =    7.800000000  Real Time[s] =    2  Completed 78%
+Current Sim Time[s] =    7.900000000  Real Time[s] =    2  Completed 79%
+Current Sim Time[s] =    8.000000000  Real Time[s] =    2  Completed 80%
+Current Sim Time[s] =    8.100000000  Real Time[s] =    2  Completed 81%
+Current Sim Time[s] =    8.200000000  Real Time[s] =    2  Completed 82%
+Current Sim Time[s] =    8.300000000  Real Time[s] =    2  Completed 83%
+Current Sim Time[s] =    8.400000000  Real Time[s] =    2  Completed 84%
+Current Sim Time[s] =    8.500000000  Real Time[s] =    2  Completed 85%
+Current Sim Time[s] =    8.600000000  Real Time[s] =    2  Completed 86%
+Current Sim Time[s] =    8.700000000  Real Time[s] =    2  Completed 87%
+Current Sim Time[s] =    8.800000000  Real Time[s] =    2  Completed 88%
+Current Sim Time[s] =    8.900000000  Real Time[s] =    2  Completed 89%
+Current Sim Time[s] =    9.000000000  Real Time[s] =    2  Completed 90%
+Current Sim Time[s] =    9.100000000  Real Time[s] =    2  Completed 91%
+Current Sim Time[s] =    9.200000000  Real Time[s] =    2  Completed 92%
+Current Sim Time[s] =    9.300000000  Real Time[s] =    2  Completed 93%
+Current Sim Time[s] =    9.400000000  Real Time[s] =    2  Completed 94%
+Current Sim Time[s] =    9.500000000  Real Time[s] =    2  Completed 95%
+Current Sim Time[s] =    9.600000000  Real Time[s] =    2  Completed 96%
+Current Sim Time[s] =    9.700000000  Real Time[s] =    2  Completed 97%
+Current Sim Time[s] =    9.800000000  Real Time[s] =    2  Completed 98%
+Current Sim Time[s] =    9.900000000  Real Time[s] =    2  Completed 99%
+Current Sim Time[s] =   10.000000000  Real Time[s] =    2  Completed100%
+Events in Partition 0: 720198 (100%), 663 (0%) mobility (total: 100%)
+Executed 720861 events in:   4.6065 Sec 

@@ -1,0 +1,80 @@
+# IMPORTANT: If the Software includes one or more computer programs bearing a Keysight copyright notice and in
+# source code format (“Source Files”), such Source Files are subject to the terms and conditions of the Keysight
+# Software End-User License Agreement (“EULA”) www.Keysight.com/find/sweula and these Supplemental Terms.
+# BY USING THE SOURCE FILES, YOU AGREE TO BE BOUND BY THE TERMS AND CONDITIONS OF THE EULA INCLUDING THESE
+# SUPPLEMENTAL TERMS.IF YOU DO NOT AGREE TO THESE TERMS AND CONDITIONS, DO NOT USE THE SOFTWARE.
+#
+#	1.	Additional Rights and Limitations. If Source Files are included with the Software, Keysight grants you
+#		a limited, non-exclusive license, without a right to sub-license, to use the Source Files solely for its
+#		intended function as part of the Software. You are not permitted to, and shall not, incorporate or use
+#		any portion of the Source Files or the algorithms and ideas therein in connection with any other software.
+#		You own any such modifications and Keysight retains all right, title and interest in the underlying
+#		Software and Source Files. All rights not expressly granted are reserved by Keysight.
+#
+#	2.	Distribution Restriction. You will not distribute the Source Files, unmodified or modified, or any
+#		Derivative File to an external party without Keysight’s prior written authorization and will be pursuant
+#		to an enforceable agreement that provides similar protections for Keysight and its suppliers as those
+#		contained in the EULA and these Supplemental Terms. “Derivative File” means any program, library or file
+#		that comprises or contains any portion of, or is in whole or in part based upon, or is a derivative work
+#		of, the Software or any executable code and/or Source Files supplied by Keysight, including, but not
+#		limited to, the simulation kernel, model libraries, or model files, or containing portions of Source
+#		Files therefrom.
+#
+#	3.	General. Capitalized terms used in these Supplemental Terms and not otherwise defined herein shall have
+#		the meanings assigned to them in the EULA. To the extent that any of these Supplemental Terms conflict
+#		with terms in the EULA, these Supplemental Terms control solely with respect to the Source Files.
+
+PURPOSE:-
+-------
+To test handover in 5g Network.
+
+SCENARIO:-
+---------
+One 5g subnet is present in the scenario, having two gNodeB's
+and one user equipment (UE). Node 2 is the UE and nodes 5, 8 are gNodeB's.
+One LTE subnet is present in the scenario, having one base stations (eNodeB)
+and one user equipment (UE). Nodes 2 is the UE and node 1 is eNodeB.
+Node 3 is MME. Node 4 is SGW. Node 6 is PGW. Node 7 is CN.
+
+
+TOPOLOGY:
+---------
+                CN[7]
+                 |
+                 |
+                PGW[6]
+                 |
+                 |
+              SGW[4] MME[3]
+                 \   /
+                  \ /
+                  HUB
+                 / |  \
+                /  |   \
+               /   |    \
+              /    |     \
+     gNodeB[5] eNodeB[1] gNodeB[8]
+              \    |    /
+               \   |   /
+                \  |  /
+                 UE[2]
+
+
+CBR flows ares:
+-CBR 7 2 0 512 1MS 0.3S 8S 
+-CBR 2 7 0 512 1MS 0.3S 8S 
+
+RUN:-
+----
+Run '<QUALNET_HOME>/bin/qualnet handover.config'.
+
+
+DESCRIPTION OF THE FILES:-
+------------------------
+1. handover.config - QualNet configuration input file.
+2. handover.app    - QualNet configuration file for application input.
+3. handover.nodes  - QualNet node placement file for the simulation run.
+4. handover.expected.stat - QualNet statistics collection.
+5. default.fading - Fading File
+6. README - This file
+7. handover.routes-static - Static Routes File.
